@@ -6,7 +6,6 @@ Geospatial health disproportionality remains a critical public health concern, d
 
 
 ```{R}
-# Run from the extracted spatial_copula_vae directory.
 # install.packages(c("torch", "Matrix", "sf", "spdep", "pROC"))
 # torch::install_torch()  # only if the runtime has not been installed
 source("spatial_copula_vae.R")
