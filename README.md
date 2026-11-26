@@ -44,7 +44,7 @@ abline(v = fit$best_epoch, lty = 2)
 
 # User-data adaptation (replace paths/column names; do not run unchanged):
 if (FALSE) {
-  df <- read.csv("malnutrition.csv", check.names = FALSE)
+  df <- read.csv("UserData.csv", check.names = FALSE)
   predictors <- c("mother_age", "child_age", "haz", "waz", "whz")
   # Never include outcomes, their deterministic derivatives, or row identifiers in x.
   # Match your scientific prediction time: future/unavailable covariates also leak information.
